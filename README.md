@@ -1,6 +1,5 @@
 <h2 align="center">Hi 👋, I'm Rizky Aryendi Gumilang</h2>
 <p align="center">
-  <strong>Technical Consultant Analyst</strong> · Cloud Infrastructure, APM, SIEM &amp; DevSecOps · Full-Stack &amp; Data
 </p>
 
 - 💼 **Currently:** Technical Consultant Analyst (Dynatrace APM, IronSky SIEM, SecIron &amp; Cloud)
